@@ -1,0 +1,10 @@
+[project]
+name = "videovain"
+version = "0.1.0"
+description = "Video Processing, Recovery & Compression"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = ["pyinstaller>=6"]
