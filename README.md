@@ -14,8 +14,8 @@ bin\ffprobe.exe
 bin\untrunc\untrunc.exe   (mais as DLLs que vierem no zip)
 ```
 
-- FFmpeg (essentials): https://gyan.dev/ffmpeg/builds
-- untrunc: https://github.com/anthwlock/untrunc/releases/latest
+- FFmpeg (essentials): <https://gyan.dev/ffmpeg/builds>
+- untrunc: <https://github.com/anthwlock/untrunc/releases/latest>
 
 ## Rodar
 
@@ -35,6 +35,5 @@ Copie a pasta `dist\VideoVain` inteira. Python não precisa estar instalado.
 
 - Reparo não é garantido. Dados perdidos ou sobrescritos não voltam.
 - Trabalhe com uma cópia se o disco ou cartão de origem estiver com defeito.
-- A integração com o untrunc ainda não foi testada com o programa real.
 - Na compressão, legendas não são copiadas e vídeo de 10 bits/HDR vira 8 bits.
 - Log da última execução: `%TEMP%\VideoVain.log`
